@@ -1,2 +1,3 @@
-# DSAA-Collaborated-Project
-DSAA Finals Collaborated Project /w Jilyann Legarda
+# DSAA-Finals Student Record System
+ts hard bruh....
+
